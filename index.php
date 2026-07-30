@@ -15,19 +15,94 @@ $categories = $category->getAll(1);
 ?>
 
 <!-- Hero Section -->
-<section class="hero-section mt-4">
+<section class="hero-section position-relative overflow-hidden">
+
+    <div class="hero-bg-circle hero-circle-1"></div>
+    <div class="hero-bg-circle hero-circle-2"></div>
+
     <div class="container">
-        <div class="row align-items-center">
+
+        <div class="row align-items-center min-vh-75">
+
             <div class="col-lg-6">
-                <h1 class="hero-title">Welcome to <?php echo SITE_NAME; ?></h1>
-                <p class="hero-subtitle">Discover amazing products at unbeatable prices. Shop the latest trends with fast delivery.</p>
-                <a href="<?php echo SITE_URL; ?>/search.php" class="btn btn-light btn-lg">Shop Now</a>
+
+                <span class="hero-badge">
+                    <i class="bi bi-lightning-charge-fill"></i>
+                    Trending Collection 2026
+                </span>
+
+                <h1 class="hero-title">
+                    Shop Smarter,
+                    <span>Live Better.</span>
+                </h1>
+
+                <p class="hero-description">
+
+                    Discover premium electronics,
+                    fashion, accessories and everyday
+                    essentials with lightning-fast delivery
+                    and unbeatable prices.
+
+                </p>
+
+                <div class="hero-rating">
+
+                    ⭐⭐⭐⭐⭐
+
+                    <span>
+                        Trusted by 10,000+ Happy Customers
+                    </span>
+
+                </div>
+
+                <div class="hero-buttons">
+
+                    <a href="<?= SITE_URL ?>/search.php"
+                       class="btn btn-shop">
+
+                        Shop Now
+
+                    </a>
+
+                    <a href="<?= SITE_URL ?>/search.php"
+                       class="btn btn-outline-shop">
+
+                        Explore Deals
+
+                    </a>
+
+                </div>
+
             </div>
+
             <div class="col-lg-6 text-center">
-                <img src="<?php echo SITE_URL; ?>/assets/images/hero-banner.jpg" alt="Shopping" class="img-fluid rounded" style="max-height: 400px;">
+
+                <div class="hero-image-wrapper">
+
+                    <img
+                    src="<?= SITE_URL ?>/assets/images/hero-banner.jpg"
+                    class="hero-image img-fluid">
+
+                    <div class="floating-card card-one">
+
+                        🚚 Free Shipping
+
+                    </div>
+
+                    <div class="floating-card card-two">
+
+                        ⭐ Best Seller
+
+                    </div>
+
+                </div>
+
             </div>
+
         </div>
+
     </div>
+
 </section>
 
 <!-- Categories Section -->
